@@ -1,0 +1,37 @@
+[INFO] [launch]: All log files can be found below /home/vboxuser/.ros/log/2026-11-03-21-57-09-441262-process-75872
+[INFO] [launch]: Default logging verbosity is set to INFO
+urdf_file_name : turtlebot3_burger.urdf
+[INFO] [gzserver-1]: process started with pid [75951]
+[INFO] [robot_state_publisher-2]: process started with pid [75953]
+[INFO] [spawn_entity.py-3]: process started with pid [75955]
+[robot_state_publisher-2] [INFO] [1793723230.806796579] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-2] [INFO] [1793723230.807428092] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1793723230.808165466] [robot_state_publisher]: got segment base_scan
+[robot_state_publisher-2] [INFO] [1793723230.808181754] [robot_state_publisher]: got segment caster_back_link
+[robot_state_publisher-2] [INFO] [1793723230.808190020] [robot_state_publisher]: got segment imu_link
+[robot_state_publisher-2] [INFO] [1793723230.808197221] [robot_state_publisher]: got segment wheel_left_link
+[robot_state_publisher-2] [INFO] [1793723230.808203795] [robot_state_publisher]: got segment wheel_right_link
+[spawn_entity.py-3] [INFO] [1793723231.199347365] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-3] [INFO] [1793723231.200164203] [spawn_entity]: Loading entity XML from file /home/vboxuser/ros2_ws/install/tb3_name_drawer/share/tb3_name_drawer/models/turtlebot3_burger_fastacc/model.sdf
+[spawn_entity.py-3] [INFO] [1793723231.201151519] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-3] [INFO] [1793723231.201847897] [spawn_entity]: Waiting for service /spawn_entity
+[gzserver-1] Error Code 12 Msg: Unable to find uri[model://ground_plane]
+[gzserver-1] Error Code 12 Msg: Unable to find uri[model://sun]
+[spawn_entity.py-3] [INFO] [1793723231.707608565] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-3] [INFO] [1793723232.062288212] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [burger]
+[gzserver-1] [INFO] [1793723232.084462434] [turtlebot3_imu]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[INFO] [spawn_entity.py-3]: process has finished cleanly [pid 75955]
+[gzserver-1] [INFO] [1793723232.318081111] [turtlebot3_diff_drive]: Wheel pair 1 separation set to [0.160000m]
+[gzserver-1] [INFO] [1793723232.318134491] [turtlebot3_diff_drive]: Wheel pair 1 diameter set to [0.066000m]
+[gzserver-1] [INFO] [1793723232.321939480] [turtlebot3_diff_drive]: Subscribed to [/cmd_vel]
+[gzserver-1] [INFO] [1793723232.334355420] [turtlebot3_diff_drive]: Advertise odometry on [/odom]
+[gzserver-1] [INFO] [1793723232.343070058] [turtlebot3_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+[gzserver-1] [INFO] [1793723232.372341645] [turtlebot3_joint_state]: Going to publish joint [wheel_left_joint]
+[gzserver-1] [INFO] [1793723232.372442307] [turtlebot3_joint_state]: Going to publish joint [wheel_right_joint]
+[robot_state_publisher-2] [INFO] [1793725028.504448199] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[INFO] [gzserver-1]: sending signal 'SIGINT' to process[gzserver-1]
+[ERROR] [robot_state_publisher-2]: process has died [pid 75953, exit code -2, cmd '/opt/ros/humble/lib/robot_state_publisher/robot_state_publisher --ros-args -r __node:=robot_state_publisher --params-file /tmp/launch_params_0mfvthc8'].
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+[INFO] [gzserver-1]: process has finished cleanly [pid 75951]

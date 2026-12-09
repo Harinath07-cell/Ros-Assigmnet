@@ -1,0 +1,43 @@
+[INFO] [launch]: All log files can be found below /home/vboxuser/.ros/log/2026-11-03-21-57-27-117956-process-76504
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [name_drawer-1]: process started with pid [76505]
+[name_drawer-1] [INFO] [1793723248.152039003] [name_drawer]: Writing "HARINATH" by publishing Twist on /cmd_vel
+[name_drawer-1] [INFO] [1793723248.152931892] [name_drawer]: Waiting for odometry...
+[name_drawer-1] [INFO] [1793723248.155053937] [name_drawer]: Letter 1/8: H
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[name_drawer-1] [INFO] [1793725028.547495397] [name_drawer]: Interrupted - stopping robot
+[INFO] [name_drawer-1]: sending signal 'SIGINT' to process[name_drawer-1]
+[name_drawer-1] Traceback (most recent call last):
+[name_drawer-1]   File "/home/vboxuser/ros2_ws/install/tb3_name_drawer/lib/tb3_name_drawer/name_drawer", line 33, in <module>
+[name_drawer-1]     sys.exit(load_entry_point('tb3-name-drawer', 'console_scripts', 'name_drawer')())
+[name_drawer-1]   File "/home/vboxuser/ros2_ws/build/tb3_name_drawer/tb3_name_drawer/name_drawer.py", line 224, in main
+[name_drawer-1]     self.csv_file.close()
+[name_drawer-1]   File "/home/vboxuser/ros2_ws/build/tb3_name_drawer/tb3_name_drawer/name_drawer.py", line 142, in stop
+[name_drawer-1]     self.spin_for(0.05)
+[name_drawer-1]   File "/home/vboxuser/ros2_ws/build/tb3_name_drawer/tb3_name_drawer/name_drawer.py", line 129, in spin_for
+[name_drawer-1]     rclpy.spin_once(self, timeout_sec=0.01)
+[name_drawer-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 208, in spin_once
+[name_drawer-1]     executor.spin_once(timeout_sec=timeout_sec)
+[name_drawer-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 812, in spin_once
+[name_drawer-1]     self._spin_once_impl(timeout_sec)
+[name_drawer-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 807, in _spin_once_impl
+[name_drawer-1]     handler()
+[name_drawer-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/task.py", line 293, in __call__
+[name_drawer-1]     self._execute_coroutine_step(self._handler)
+[name_drawer-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/task.py", line 309, in _execute_coroutine_step
+[name_drawer-1]     result = coro.send(None)
+[name_drawer-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 488, in handler
+[name_drawer-1]     await call_coroutine(entity, arg)
+[name_drawer-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 407, in _execute_subscription
+[name_drawer-1]     await await_or_execute(sub.callback, msg)
+[name_drawer-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+[name_drawer-1]     return callback(*args)
+[name_drawer-1]   File "/home/vboxuser/ros2_ws/build/tb3_name_drawer/tb3_name_drawer/name_drawer.py", line 116, in _on_odom
+[name_drawer-1]     self.trace_pub.publish(self.trace)
+[name_drawer-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 70, in publish
+[name_drawer-1]     self.__publisher.publish(msg)
+[name_drawer-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/geometry_msgs/msg/_point.py", line 127, in x
+[name_drawer-1]     @builtins.property
+[name_drawer-1] KeyboardInterrupt
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+[ERROR] [name_drawer-1]: process has died [pid 76505, exit code -2, cmd '/home/vboxuser/ros2_ws/install/tb3_name_drawer/lib/tb3_name_drawer/name_drawer --ros-args -r __node:=name_drawer --params-file /tmp/launch_params_ig99_ioz'].

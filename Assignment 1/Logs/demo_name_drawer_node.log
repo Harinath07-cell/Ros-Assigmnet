@@ -1,0 +1,15 @@
+[INFO] [launch]: All log files can be found below /home/vboxuser/.ros/log/2026-11-03-22-41-58-275418-process-145779
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [name_drawer-1]: process started with pid [145786]
+[name_drawer-1] [INFO] [1793725919.247296902] [name_drawer]: Writing "HARINATH" by publishing Twist on /cmd_vel
+[name_drawer-1] [INFO] [1793725919.248564666] [name_drawer]: Waiting for odometry...
+[name_drawer-1] [INFO] [1793725919.257665904] [name_drawer]: Letter 1/8: H
+[name_drawer-1] [INFO] [1793725976.510102996] [name_drawer]: Letter 2/8: A
+[name_drawer-1] [INFO] [1793726029.854609950] [name_drawer]: Letter 3/8: R
+[name_drawer-1] [INFO] [1793726096.114590863] [name_drawer]: Letter 4/8: I
+[name_drawer-1] [INFO] [1793726160.288433196] [name_drawer]: Letter 5/8: N
+[name_drawer-1] [INFO] [1793726208.466241828] [name_drawer]: Letter 6/8: A
+[name_drawer-1] [INFO] [1793726272.520328725] [name_drawer]: Letter 7/8: T
+[name_drawer-1] [INFO] [1793726312.613617549] [name_drawer]: Letter 8/8: H
+[name_drawer-1] [INFO] [1793726421.663299754] [name_drawer]: Finished writing "HARINATH" in 502 s
+[INFO] [name_drawer-1]: process has finished cleanly [pid 145786]

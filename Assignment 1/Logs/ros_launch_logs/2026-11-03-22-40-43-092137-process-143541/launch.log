@@ -1,0 +1,21 @@
+1793725843.0945170 [INFO] [launch]: All log files can be found below /home/vboxuser/.ros/log/2026-11-03-22-40-43-092137-process-143541
+1793725843.0947115 [INFO] [launch]: Default logging verbosity is set to INFO
+1793725844.7289836 [INFO] [gzserver-1]: process started with pid [143622]
+1793725844.7298057 [INFO] [gzclient-2]: process started with pid [143624]
+1793725844.7299678 [INFO] [robot_state_publisher-3]: process started with pid [143626]
+1793725844.7303660 [INFO] [spawn_entity.py-4]: process started with pid [143628]
+1793725844.7304945 [INFO] [rviz2-5]: process started with pid [143639]
+1793725847.0376272 [gzserver-1] [INFO] [1793725847.035727485] [turtlebot3_imu]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+1793725847.4887705 [gzserver-1] [INFO] [1793725847.482855299] [turtlebot3_diff_drive]: Wheel pair 1 separation set to [0.160000m]
+1793725847.4900725 [gzserver-1] [INFO] [1793725847.482927793] [turtlebot3_diff_drive]: Wheel pair 1 diameter set to [0.066000m]
+1793725847.4942844 [gzserver-1] [INFO] [1793725847.494055058] [turtlebot3_diff_drive]: Subscribed to [/cmd_vel]
+1793725847.5089812 [gzserver-1] [INFO] [1793725847.507410733] [turtlebot3_diff_drive]: Advertise odometry on [/odom]
+1793725847.5258944 [gzserver-1] [INFO] [1793725847.523556159] [turtlebot3_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+1793725847.5810297 [gzserver-1] [INFO] [1793725847.579019471] [turtlebot3_joint_state]: Going to publish joint [wheel_left_joint]
+1793725847.5830536 [gzserver-1] [INFO] [1793725847.579445702] [turtlebot3_joint_state]: Going to publish joint [wheel_right_joint]
+1793725847.6037729 [INFO] [spawn_entity.py-4]: process has finished cleanly [pid 143628]
+1793726581.6842885 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1793726582.0754693 [INFO] [robot_state_publisher-3]: process has finished cleanly [pid 143626]
+1793726582.2501364 [INFO] [gzclient-2]: process has finished cleanly [pid 143624]
+1793726582.5604634 [INFO] [rviz2-5]: process has finished cleanly [pid 143639]
+1793726582.5861971 [INFO] [gzserver-1]: process has finished cleanly [pid 143622]
