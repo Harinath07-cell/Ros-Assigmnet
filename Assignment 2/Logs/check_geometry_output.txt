@@ -1,0 +1,13 @@
+link         mesh               URDF bbox min (m)            URDF bbox max (m)            err(mm)
+base_link    base_link.stl      (-0.050, -0.165,  0.050)     ( 0.252,  0.165,  0.220)     0.000
+left_wheel   right_wheel.stl    (-0.100,  0.165,  0.000)     ( 0.100,  0.215,  0.200)     0.000
+right_wheel  left_wheel.stl     (-0.100, -0.215,  0.000)     ( 0.100, -0.165,  0.200)     0.000
+caster_link  caster_wheel.stl   ( 0.143, -0.040,  0.000)     ( 0.223,  0.040,  0.050)     0.000
+lidar_link   lidar.stl          ( 0.050, -0.050,  0.220)     ( 0.150,  0.050,  0.250)     0.000
+camera_link  camera.stl         ( 0.185, -0.015,  0.200)     ( 0.215,  0.015,  0.225)     0.000
+
+left_wheel: axle centre [0.   0.19 0.1 ], lowest point z = 0.0000 m
+right_wheel: axle centre [ 0.   -0.19  0.1 ], lowest point z = 0.0000 m
+caster_link: ball centre [0.1827 0.     0.04  ], lowest point z = 0.0000 m
+wheel separation = 0.380 m
+RESULT: PASS - all meshes at their CAD positions

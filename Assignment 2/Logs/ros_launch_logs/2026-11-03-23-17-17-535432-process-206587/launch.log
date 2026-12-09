@@ -1,0 +1,20 @@
+1793728037.5367992 [INFO] [launch]: All log files can be found below /home/vboxuser/.ros/log/2026-11-03-23-17-17-535432-process-206587
+1793728037.5370476 [INFO] [launch]: Default logging verbosity is set to INFO
+1793728039.2554266 [INFO] [gzserver-1]: process started with pid [206668]
+1793728039.2560000 [INFO] [gzclient-2]: process started with pid [206670]
+1793728039.2562492 [INFO] [robot_state_publisher-3]: process started with pid [206672]
+1793728039.2564991 [INFO] [spawn_entity.py-4]: process started with pid [206674]
+1793728039.2568319 [INFO] [rviz2-5]: process started with pid [206676]
+1793728041.5960784 [gzserver-1] [INFO] [1793728041.593465002] [harinath_diff_drive]: Wheel pair 1 separation set to [0.380000m]
+1793728041.5973175 [gzserver-1] [INFO] [1793728041.596445320] [harinath_diff_drive]: Wheel pair 1 diameter set to [0.200000m]
+1793728041.6107602 [gzserver-1] [INFO] [1793728041.600255771] [harinath_diff_drive]: Subscribed to [/cmd_vel]
+1793728041.6252787 [gzserver-1] [INFO] [1793728041.619937351] [harinath_diff_drive]: Advertise odometry on [/odom]
+1793728041.6370881 [gzserver-1] [INFO] [1793728041.633012106] [harinath_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+1793728041.6712320 [gzserver-1] [INFO] [1793728041.668133844] [harinath_joint_states]: Going to publish joint [left_wheel_joint]
+1793728041.6722023 [gzserver-1] [INFO] [1793728041.668265141] [harinath_joint_states]: Going to publish joint [right_wheel_joint]
+1793728041.7640612 [INFO] [spawn_entity.py-4]: process has finished cleanly [pid 206674]
+1793728322.7359586 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1793728322.9342709 [INFO] [robot_state_publisher-3]: process has finished cleanly [pid 206672]
+1793728323.1414306 [INFO] [gzclient-2]: process has finished cleanly [pid 206670]
+1793728323.2174430 [INFO] [rviz2-5]: process has finished cleanly [pid 206676]
+1793728323.2898207 [INFO] [gzserver-1]: process has finished cleanly [pid 206668]
