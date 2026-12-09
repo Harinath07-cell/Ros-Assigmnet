@@ -1,0 +1,10 @@
+from (+0.45, +2.38) to waypoint (-0.40, +0.20)
+  reached (-0.33, +0.29) yaw +233 deg
+from (-0.33, +0.29) to waypoint (-2.20, +0.10)
+  reached (-2.05, +0.10) yaw +166 deg
+from (-2.05, +0.10) to waypoint (-1.80, +2.30)
+  reached (-1.83, +2.16) yaw +72 deg
+from (-1.83, +2.16) to waypoint (-2.00, +0.60)
+  reached (-1.97, +0.75) yaw -108 deg
+from (-1.97, +0.75) to waypoint (-3.30, +0.30)
+  reached (-3.19, +0.32) yaw +196 deg

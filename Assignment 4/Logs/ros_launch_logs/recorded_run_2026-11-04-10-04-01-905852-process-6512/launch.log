@@ -1,0 +1,17 @@
+1793766841.9072704 [INFO] [launch]: All log files can be found below /home/vboxuser/.ros/log/2026-11-04-10-04-01-905852-process-6512
+1793766841.9075229 [INFO] [launch]: Default logging verbosity is set to INFO
+1793766844.1988523 [INFO] [gzserver-1]: process started with pid [6519]
+1793766844.1994636 [INFO] [gzclient-2]: process started with pid [6521]
+1793766844.2102237 [INFO] [robot_state_publisher-3]: process started with pid [6523]
+1793766844.2114825 [INFO] [spawn_entity.py-4]: process started with pid [6525]
+1793766844.2123606 [INFO] [async_slam_toolbox_node-5]: process started with pid [6527]
+1793766844.2398925 [INFO] [rviz2-6]: process started with pid [6529]
+1793766849.5874245 [gzserver-1] [INFO] [1793766849.586477388] [camera_controller]: Publishing camera info to [/camera/camera_info]
+1793766849.8523202 [gzserver-1] [INFO] [1793766849.844193478] [harinath_diff_drive]: Wheel pair 1 separation set to [0.380000m]
+1793766849.8525093 [gzserver-1] [INFO] [1793766849.844302907] [harinath_diff_drive]: Wheel pair 1 diameter set to [0.200000m]
+1793766849.8525918 [gzserver-1] [INFO] [1793766849.846541089] [harinath_diff_drive]: Subscribed to [/cmd_vel]
+1793766849.8552675 [gzserver-1] [INFO] [1793766849.854135856] [harinath_diff_drive]: Advertise odometry on [/odom]
+1793766849.8934934 [gzserver-1] [INFO] [1793766849.891018698] [harinath_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+1793766849.9680114 [gzserver-1] [INFO] [1793766849.961546997] [harinath_joint_states]: Going to publish joint [left_wheel_joint]
+1793766849.9719353 [gzserver-1] [INFO] [1793766849.969398521] [harinath_joint_states]: Going to publish joint [right_wheel_joint]
+1793766850.0269873 [INFO] [spawn_entity.py-4]: process has finished cleanly [pid 6525]

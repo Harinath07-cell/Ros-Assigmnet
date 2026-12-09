@@ -1,0 +1,12 @@
+map /home/vboxuser/ros2_ws/src/harinath_bot_slam/maps/map.yaml: 162 x 122 cells, resolution 0.05 m, 1196 occupied cells
+occupied cell -> nearest true outline: mean 2.7 cm, median 2.5 cm, 95% 6.5 cm, max 7.7 cm
+occupied cells within 10 cm of a true outline: 100.0 %
+true outline covered by an occupied cell within 10 cm:
+  outer walls (inner faces)  100.0 %
+  inner wall A               100.0 %
+  inner wall B               100.0 %
+  red box                     84.1 %
+  green cylinder             100.0 %
+  blue box                    73.3 %
+  yellow cylinder             83.9 %
+  orange box                  90.6 %

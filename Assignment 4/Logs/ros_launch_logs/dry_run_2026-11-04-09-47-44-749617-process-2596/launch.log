@@ -1,0 +1,22 @@
+1793765864.7515981 [INFO] [launch]: All log files can be found below /home/vboxuser/.ros/log/2026-11-04-09-47-44-749617-process-2596
+1793765864.7519004 [INFO] [launch]: Default logging verbosity is set to INFO
+1793765867.6876631 [INFO] [gzserver-1]: process started with pid [2606]
+1793765867.6878774 [INFO] [gzclient-2]: process started with pid [2608]
+1793765867.6880629 [INFO] [robot_state_publisher-3]: process started with pid [2610]
+1793765867.6881683 [INFO] [spawn_entity.py-4]: process started with pid [2612]
+1793765867.6882515 [INFO] [async_slam_toolbox_node-5]: process started with pid [2614]
+1793765867.6883330 [INFO] [rviz2-6]: process started with pid [2616]
+1793765875.9891076 [gzserver-1] [INFO] [1793765875.977525086] [camera_controller]: Publishing camera info to [/camera/camera_info]
+1793765876.3873608 [gzserver-1] [INFO] [1793765876.386393712] [harinath_diff_drive]: Wheel pair 1 separation set to [0.380000m]
+1793765876.3883224 [gzserver-1] [INFO] [1793765876.387340012] [harinath_diff_drive]: Wheel pair 1 diameter set to [0.200000m]
+1793765876.4074173 [gzserver-1] [INFO] [1793765876.395988210] [harinath_diff_drive]: Subscribed to [/cmd_vel]
+1793765876.4385321 [gzserver-1] [INFO] [1793765876.419714650] [harinath_diff_drive]: Advertise odometry on [/odom]
+1793765876.4398992 [gzserver-1] [INFO] [1793765876.438580303] [harinath_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+1793765876.4901681 [INFO] [spawn_entity.py-4]: process has finished cleanly [pid 2612]
+1793765876.5812595 [gzserver-1] [INFO] [1793765876.578341665] [harinath_joint_states]: Going to publish joint [left_wheel_joint]
+1793765876.5816255 [gzserver-1] [INFO] [1793765876.578557654] [harinath_joint_states]: Going to publish joint [right_wheel_joint]
+1793766295.4365315 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1793766295.8114681 [INFO] [async_slam_toolbox_node-5]: process has finished cleanly [pid 2614]
+1793766295.8245890 [INFO] [robot_state_publisher-3]: process has finished cleanly [pid 2610]
+1793766296.1686053 [INFO] [gzserver-1]: process has finished cleanly [pid 2606]
+1793766296.2952487 [INFO] [rviz2-6]: process has finished cleanly [pid 2616]

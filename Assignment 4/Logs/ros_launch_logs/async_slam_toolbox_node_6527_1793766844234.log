@@ -1,0 +1,3 @@
+[INFO] [1793766844.265827585] [slam_toolbox]: Node using stack size 40000000
+[INFO] [1793766844.335215234] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[INFO] [1793766844.335682344] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
