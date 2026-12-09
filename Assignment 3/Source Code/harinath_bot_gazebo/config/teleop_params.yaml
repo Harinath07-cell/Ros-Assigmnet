@@ -1,0 +1,6 @@
+# teleop_twist_keyboard settings for the Harinath 2WD robot (0.43 m wide, 0.2 m wheels).
+# Lower than the node defaults (0.5 m/s, 1.0 rad/s) so the robot is easy to steer indoors.
+teleop_twist_keyboard:
+  ros__parameters:
+    speed: 0.3   # m/s for i / ,
+    turn: 0.8    # rad/s for j / l

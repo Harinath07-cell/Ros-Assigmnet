@@ -1,0 +1,5 @@
+1793730624.1871188 [INFO] [launch]: All log files can be found below /home/vboxuser/.ros/log/2026-11-04-00-00-24-185277-process-280472
+1793730624.1878426 [INFO] [launch]: Default logging verbosity is set to INFO
+1793730624.2939358 [INFO] [gnome-terminal-1]: process started with pid [280473]
+1793731020.4838376 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1793731020.5604529 [ERROR] [gnome-terminal-1]: process has died [pid 280473, exit code -2, cmd 'gnome-terminal --wait --title=Teleop -- /opt/ros/humble/lib/teleop_twist_keyboard/teleop_twist_keyboard --ros-args -r __node:=teleop_twist_keyboard --params-file /home/vboxuser/ros2_ws/install/harinath_bot_gazebo/share/harinath_bot_gazebo/config/teleop_params.yaml -r cmd_vel:=/cmd_vel'].

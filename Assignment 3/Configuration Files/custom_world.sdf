@@ -1,0 +1,148 @@
+<?xml version="1.0"?>
+<!--
+  Assignment 3 - custom Gazebo world for the Harinath 2WD robot.
+
+  An 8 m x 6 m room (inner faces at x = +-4, y = +-3) with:
+    * two inner walls that create a west room and a south-east bay (asymmetric, good for SLAM)
+    * five coloured obstacles (boxes and cylinders) for the LiDAR and camera
+    * the sun plus two ceiling point lights
+  Walls are 0.8 m high so they cut the LiDAR scan plane (z = 0.235 m).
+  Every passage is at least 1 m wide for the 0.43 m wide robot (needed for Nav2 later).
+  Only ground_plane and sun are included from the model path; everything else is inline.
+-->
+<sdf version="1.6">
+  <world name="harinath_world">
+
+    <include><uri>model://ground_plane</uri></include>
+    <include><uri>model://sun</uri></include>
+
+    <light name="ceiling_light_west" type="point">
+      <pose>-2 0 2.5 0 0 0</pose>
+      <diffuse>0.6 0.6 0.55 1</diffuse>
+      <specular>0.1 0.1 0.1 1</specular>
+      <attenuation><range>8</range><constant>0.5</constant><linear>0.05</linear><quadratic>0.01</quadratic></attenuation>
+      <cast_shadows>false</cast_shadows>
+    </light>
+    <light name="ceiling_light_east" type="point">
+      <pose>2 0 2.5 0 0 0</pose>
+      <diffuse>0.6 0.6 0.55 1</diffuse>
+      <specular>0.1 0.1 0.1 1</specular>
+      <attenuation><range>8</range><constant>0.5</constant><linear>0.05</linear><quadratic>0.01</quadratic></attenuation>
+      <cast_shadows>false</cast_shadows>
+    </light>
+
+    <scene>
+      <ambient>0.45 0.45 0.45 1</ambient>
+      <background>0.75 0.8 0.85 1</background>
+      <shadows>false</shadows>
+    </scene>
+
+    <gui fullscreen="0">
+      <camera name="user_camera">
+        <pose>0 -7.2 6.8 0 0.80 1.5708</pose>
+        <view_controller>orbit</view_controller>
+      </camera>
+    </gui>
+
+    <physics type="ode">
+      <real_time_update_rate>1000.0</real_time_update_rate>
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+    </physics>
+
+    <!-- ================= walls (one static model, one link per wall) ================= -->
+    <model name="room_walls">
+      <static>true</static>
+      <link name="wall_north">
+        <pose>0 3.075 0.4 0 0 0</pose>
+        <collision name="c"><geometry><box><size>8.3 0.15 0.8</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>8.3 0.15 0.8</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="wall_south">
+        <pose>0 -3.075 0.4 0 0 0</pose>
+        <collision name="c"><geometry><box><size>8.3 0.15 0.8</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>8.3 0.15 0.8</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="wall_east">
+        <pose>4.075 0 0.4 0 0 0</pose>
+        <collision name="c"><geometry><box><size>0.15 6.0 0.8</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.15 6.0 0.8</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="wall_west">
+        <pose>-4.075 0 0.4 0 0 0</pose>
+        <collision name="c"><geometry><box><size>0.15 6.0 0.8</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.15 6.0 0.8</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <!-- inner wall A: x = -1.2, from y = 0.6 to the north wall (west room) -->
+      <link name="inner_wall_a">
+        <pose>-1.2 1.8 0.4 0 0 0</pose>
+        <collision name="c"><geometry><box><size>0.15 2.4 0.8</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.15 2.4 0.8</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <!-- inner wall B: y = -0.9, from x = 1.6 to the east wall (south-east bay) -->
+      <link name="inner_wall_b">
+        <pose>2.8 -0.9 0.4 0 0 0</pose>
+        <collision name="c"><geometry><box><size>2.4 0.15 0.8</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>2.4 0.15 0.8</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+    </model>
+
+    <!-- ================= obstacles / objects ================= -->
+    <model name="red_box">
+      <static>true</static>
+      <pose>-2.6 -1.6 0.25 0 0 0.3</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.6 0.6 0.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.6 0.6 0.5</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Red</name></script></material></visual>
+      </link>
+    </model>
+
+    <model name="green_cylinder">
+      <static>true</static>
+      <pose>1.8 1.6 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.3</radius><length>0.6</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.3</radius><length>0.6</length></cylinder></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Green</name></script></material></visual>
+      </link>
+    </model>
+
+    <model name="blue_box">
+      <static>true</static>
+      <pose>0.3 -2.2 0.2 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.0 0.5 0.4</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.0 0.5 0.4</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Blue</name></script></material></visual>
+      </link>
+    </model>
+
+    <model name="yellow_cylinder">
+      <static>true</static>
+      <pose>-2.7 1.9 0.35 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.25</radius><length>0.7</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.25</radius><length>0.7</length></cylinder></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Yellow</name></script></material></visual>
+      </link>
+    </model>
+
+    <model name="orange_box">
+      <static>true</static>
+      <pose>3.2 -2.2 0.2 0 0 0.6</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.4 0.4 0.4</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.4 0.4 0.4</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Orange</name></script></material></visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>

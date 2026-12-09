@@ -1,0 +1,21 @@
+1793730473.3493838 [INFO] [launch]: All log files can be found below /home/vboxuser/.ros/log/2026-11-03-23-57-53-348216-process-276354
+1793730473.3495212 [INFO] [launch]: Default logging verbosity is set to INFO
+1793730475.0917597 [INFO] [gzserver-1]: process started with pid [276431]
+1793730475.0919662 [INFO] [gzclient-2]: process started with pid [276433]
+1793730475.0920658 [INFO] [robot_state_publisher-3]: process started with pid [276435]
+1793730475.0921445 [INFO] [spawn_entity.py-4]: process started with pid [276437]
+1793730475.0922191 [INFO] [rviz2-5]: process started with pid [276439]
+1793730478.2508683 [gzserver-1] [INFO] [1793730478.246185128] [camera_controller]: Publishing camera info to [/camera/camera_info]
+1793730478.5643981 [gzserver-1] [INFO] [1793730478.562037001] [harinath_diff_drive]: Wheel pair 1 separation set to [0.380000m]
+1793730478.5650311 [gzserver-1] [INFO] [1793730478.562332706] [harinath_diff_drive]: Wheel pair 1 diameter set to [0.200000m]
+1793730478.5717142 [gzserver-1] [INFO] [1793730478.570783053] [harinath_diff_drive]: Subscribed to [/cmd_vel]
+1793730478.5810058 [INFO] [spawn_entity.py-4]: process has finished cleanly [pid 276437]
+1793730478.5956252 [gzserver-1] [INFO] [1793730478.588087647] [harinath_diff_drive]: Advertise odometry on [/odom]
+1793730478.5999370 [gzserver-1] [INFO] [1793730478.599294139] [harinath_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+1793730478.6919758 [gzserver-1] [INFO] [1793730478.686222483] [harinath_joint_states]: Going to publish joint [left_wheel_joint]
+1793730478.6928792 [gzserver-1] [INFO] [1793730478.686267099] [harinath_joint_states]: Going to publish joint [right_wheel_joint]
+1793731020.4965076 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1793731020.8023195 [INFO] [robot_state_publisher-3]: process has finished cleanly [pid 276435]
+1793731020.9312162 [INFO] [gzclient-2]: process has finished cleanly [pid 276433]
+1793731021.1512644 [INFO] [gzserver-1]: process has finished cleanly [pid 276431]
+1793731022.0261028 [ERROR] [rviz2-5]: process has died [pid 276439, exit code -6, cmd '/opt/ros/humble/lib/rviz2/rviz2 -d /home/vboxuser/ros2_ws/install/harinath_bot_gazebo/share/harinath_bot_gazebo/rviz/sensors.rviz --ros-args --params-file /tmp/launch_params_yt3ch20g'].

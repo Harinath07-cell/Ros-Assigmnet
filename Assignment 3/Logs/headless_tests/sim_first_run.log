@@ -1,0 +1,35 @@
+[INFO] [launch]: All log files can be found below /home/vboxuser/.ros/log/2026-11-03-23-40-19-573246-process-245135
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gzserver-1]: process started with pid [245219]
+[INFO] [robot_state_publisher-2]: process started with pid [245221]
+[INFO] [spawn_entity.py-3]: process started with pid [245223]
+[robot_state_publisher-2] [INFO] [1793729420.998963268] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-2] [INFO] [1793729420.999505640] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1793729420.999552703] [robot_state_publisher]: got segment camera_link
+[robot_state_publisher-2] [INFO] [1793729420.999564711] [robot_state_publisher]: got segment camera_link_optical
+[robot_state_publisher-2] [INFO] [1793729420.999570541] [robot_state_publisher]: got segment caster_link
+[robot_state_publisher-2] [INFO] [1793729420.999575666] [robot_state_publisher]: got segment left_wheel
+[robot_state_publisher-2] [INFO] [1793729420.999580816] [robot_state_publisher]: got segment lidar_link
+[robot_state_publisher-2] [INFO] [1793729420.999585735] [robot_state_publisher]: got segment right_wheel
+[spawn_entity.py-3] [INFO] [1793729421.609343772] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-3] [INFO] [1793729421.610226528] [spawn_entity]: Loading entity published on topic robot_description
+[spawn_entity.py-3] [INFO] [1793729421.614295914] [spawn_entity]: Waiting for entity xml on robot_description
+[spawn_entity.py-3] [INFO] [1793729421.627499008] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-3] [INFO] [1793729421.628160042] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-3] [INFO] [1793729422.230890749] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-3] [INFO] [1793729422.658459948] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [harinath_bot]
+[gzserver-1] [INFO] [1793729422.804828512] [harinath_diff_drive]: Wheel pair 1 separation set to [0.380000m]
+[gzserver-1] [INFO] [1793729422.806631867] [harinath_diff_drive]: Wheel pair 1 diameter set to [0.200000m]
+[gzserver-1] [INFO] [1793729422.810862701] [harinath_diff_drive]: Subscribed to [/cmd_vel]
+[gzserver-1] [INFO] [1793729422.819885462] [harinath_diff_drive]: Advertise odometry on [/odom]
+[gzserver-1] [INFO] [1793729422.828986935] [harinath_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+[gzserver-1] [INFO] [1793729422.861109405] [harinath_joint_states]: Going to publish joint [left_wheel_joint]
+[gzserver-1] [INFO] [1793729422.861161192] [harinath_joint_states]: Going to publish joint [right_wheel_joint]
+[INFO] [spawn_entity.py-3]: process has finished cleanly [pid 245223]
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[INFO] [gzserver-1]: sending signal 'SIGINT' to process[gzserver-1]
+[robot_state_publisher-2] [INFO] [1793729584.137942807] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-2] [INFO] [1793729584.144788281] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 245221]
+[INFO] [gzserver-1]: process has finished cleanly [pid 245219]
