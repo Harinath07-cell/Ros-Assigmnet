@@ -1,0 +1,47 @@
+[INFO] [launch]: All log files can be found below /home/vboxuser/.ros/log/2026-11-04-09-27-52-544213-process-536034
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gzserver-1]: process started with pid [536060]
+[INFO] [robot_state_publisher-2]: process started with pid [536062]
+[INFO] [spawn_entity.py-3]: process started with pid [536064]
+[INFO] [async_slam_toolbox_node-4]: process started with pid [536066]
+[async_slam_toolbox_node-4] [INFO] [1793764674.921462427] [slam_toolbox]: Node using stack size 40000000
+[robot_state_publisher-2] [INFO] [1793764674.982889348] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-2] [INFO] [1793764674.985362869] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1793764674.985383995] [robot_state_publisher]: got segment camera_link
+[robot_state_publisher-2] [INFO] [1793764674.985390047] [robot_state_publisher]: got segment camera_link_optical
+[robot_state_publisher-2] [INFO] [1793764674.985395110] [robot_state_publisher]: got segment caster_link
+[robot_state_publisher-2] [INFO] [1793764674.985399628] [robot_state_publisher]: got segment left_wheel
+[robot_state_publisher-2] [INFO] [1793764674.985403956] [robot_state_publisher]: got segment lidar_link
+[robot_state_publisher-2] [INFO] [1793764674.985408472] [robot_state_publisher]: got segment lidar_scan_link
+[robot_state_publisher-2] [INFO] [1793764674.985412990] [robot_state_publisher]: got segment right_wheel
+[async_slam_toolbox_node-4] [INFO] [1793764675.071215283] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-4] [INFO] [1793764675.071791885] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[spawn_entity.py-3] [INFO] [1793764675.707679801] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-3] [INFO] [1793764675.710817966] [spawn_entity]: Loading entity published on topic robot_description
+[spawn_entity.py-3] [INFO] [1793764675.716742032] [spawn_entity]: Waiting for entity xml on robot_description
+[spawn_entity.py-3] [INFO] [1793764675.729224050] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-3] [INFO] [1793764675.729726758] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-3] [INFO] [1793764676.742319604] [spawn_entity]: Calling service /spawn_entity
+[gzserver-1] [INFO] [1793764677.832035509] [camera_controller]: Publishing camera info to [/camera/camera_info]
+[spawn_entity.py-3] [INFO] [1793764677.859323344] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [harinath_bot]
+[gzserver-1] [INFO] [1793764678.108849841] [harinath_diff_drive]: Wheel pair 1 separation set to [0.380000m]
+[gzserver-1] [INFO] [1793764678.108919730] [harinath_diff_drive]: Wheel pair 1 diameter set to [0.200000m]
+[gzserver-1] [INFO] [1793764678.112455785] [harinath_diff_drive]: Subscribed to [/cmd_vel]
+[gzserver-1] [INFO] [1793764678.123366749] [harinath_diff_drive]: Advertise odometry on [/odom]
+[gzserver-1] [INFO] [1793764678.138160849] [harinath_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+[gzserver-1] [INFO] [1793764678.172938799] [harinath_joint_states]: Going to publish joint [left_wheel_joint]
+[gzserver-1] [INFO] [1793764678.173155214] [harinath_joint_states]: Going to publish joint [right_wheel_joint]
+[INFO] [spawn_entity.py-3]: process has finished cleanly [pid 536064]
+[async_slam_toolbox_node-4] Info: clipped range threshold to be within minimum and maximum range!
+[async_slam_toolbox_node-4] Registering sensor: [Custom Described Lidar]
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [async_slam_toolbox_node-4]: sending signal 'SIGINT' to process[async_slam_toolbox_node-4]
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[INFO] [gzserver-1]: sending signal 'SIGINT' to process[gzserver-1]
+[async_slam_toolbox_node-4] [INFO] [1793764749.294402660] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-2] [INFO] [1793764749.296095059] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-2] [INFO] [1793764749.303961934] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[async_slam_toolbox_node-4] [INFO] [1793764749.304575175] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [async_slam_toolbox_node-4]: process has finished cleanly [pid 536066]
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 536062]
+[INFO] [gzserver-1]: process has finished cleanly [pid 536060]

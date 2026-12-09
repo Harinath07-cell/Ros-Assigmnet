@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>harinath_bot_slam</name>
+  <version>1.0.0</version>
+  <description>Assignment 4: SLAM Toolbox mapping of the custom Gazebo world with the Harinath 2WD robot.</description>
+  <maintainer email="harinath@example.com">Harinath</maintainer>
+  <license>Apache-2.0</license>
+  <exec_depend>harinath_bot_gazebo</exec_depend>
+  <exec_depend>slam_toolbox</exec_depend>
+  <exec_depend>nav2_map_server</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>
