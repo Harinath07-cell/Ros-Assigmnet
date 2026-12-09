@@ -1,0 +1,20 @@
+1793730099.1630571 [INFO] [launch]: All log files can be found below /home/vboxuser/.ros/log/2026-11-03-23-51-39-161736-process-264878
+1793730099.1632428 [INFO] [launch]: Default logging verbosity is set to INFO
+1793730101.4687140 [INFO] [gzserver-1]: process started with pid [264955]
+1793730101.4700034 [INFO] [gzclient-2]: process started with pid [264957]
+1793730101.4706464 [INFO] [robot_state_publisher-3]: process started with pid [264959]
+1793730101.4708862 [INFO] [spawn_entity.py-4]: process started with pid [264961]
+1793730101.4711490 [INFO] [rviz2-5]: process started with pid [264963]
+1793730108.1122477 [gzserver-1] [INFO] [1793730108.110915221] [camera_controller]: Publishing camera info to [/camera/camera_info]
+1793730108.5140927 [INFO] [spawn_entity.py-4]: process has finished cleanly [pid 264961]
+1793730108.5288603 [gzserver-1] [INFO] [1793730108.526350104] [harinath_diff_drive]: Wheel pair 1 separation set to [0.380000m]
+1793730108.5295551 [gzserver-1] [INFO] [1793730108.526542180] [harinath_diff_drive]: Wheel pair 1 diameter set to [0.200000m]
+1793730108.5548742 [gzserver-1] [INFO] [1793730108.538911780] [harinath_diff_drive]: Subscribed to [/cmd_vel]
+1793730108.5875936 [gzserver-1] [INFO] [1793730108.586494536] [harinath_diff_drive]: Advertise odometry on [/odom]
+1793730108.6360993 [gzserver-1] [INFO] [1793730108.633868973] [harinath_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+1793730108.7204037 [gzserver-1] [INFO] [1793730108.714366431] [harinath_joint_states]: Going to publish joint [left_wheel_joint]
+1793730108.7241149 [gzserver-1] [INFO] [1793730108.714530523] [harinath_joint_states]: Going to publish joint [right_wheel_joint]
+1793730138.3662670 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1793730138.6259310 [INFO] [robot_state_publisher-3]: process has finished cleanly [pid 264959]
+1793730138.8209991 [INFO] [gzclient-2]: process has finished cleanly [pid 264957]
+1793730139.1825733 [INFO] [gzserver-1]: process has finished cleanly [pid 264955]

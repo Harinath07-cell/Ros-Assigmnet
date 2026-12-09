@@ -1,0 +1,19 @@
+1793730017.3368583 [INFO] [launch]: All log files can be found below /home/vboxuser/.ros/log/2026-11-03-23-50-17-335508-process-262429
+1793730017.3370726 [INFO] [launch]: Default logging verbosity is set to INFO
+1793730019.1047583 [INFO] [gzserver-1]: process started with pid [262511]
+1793730019.1050475 [INFO] [robot_state_publisher-2]: process started with pid [262513]
+1793730019.1052084 [INFO] [spawn_entity.py-3]: process started with pid [262515]
+1793730024.5043659 [gzserver-1] [INFO] [1793730024.501947507] [camera_controller]: Publishing camera info to [/camera/camera_info]
+1793730024.7475312 [gzserver-1] [INFO] [1793730024.746571091] [harinath_diff_drive]: Wheel pair 1 separation set to [0.380000m]
+1793730024.7477357 [gzserver-1] [INFO] [1793730024.747199273] [harinath_diff_drive]: Wheel pair 1 diameter set to [0.200000m]
+1793730024.7531865 [gzserver-1] [INFO] [1793730024.750006383] [harinath_diff_drive]: Subscribed to [/cmd_vel]
+1793730024.7617836 [INFO] [spawn_entity.py-3]: process has finished cleanly [pid 262515]
+1793730024.7661796 [gzserver-1] [INFO] [1793730024.764280394] [harinath_diff_drive]: Advertise odometry on [/odom]
+1793730024.7794755 [gzserver-1] [INFO] [1793730024.778566789] [harinath_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+1793730024.8315673 [gzserver-1] [INFO] [1793730024.829673682] [harinath_joint_states]: Going to publish joint [left_wheel_joint]
+1793730024.8317723 [gzserver-1] [INFO] [1793730024.829896646] [harinath_joint_states]: Going to publish joint [right_wheel_joint]
+1793730093.7543733 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1793730093.7650802 [INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+1793730093.7721536 [INFO] [gzserver-1]: sending signal 'SIGINT' to process[gzserver-1]
+1793730093.9313693 [INFO] [robot_state_publisher-2]: process has finished cleanly [pid 262513]
+1793730094.2654741 [INFO] [gzserver-1]: process has finished cleanly [pid 262511]
